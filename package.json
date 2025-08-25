@@ -17,5 +17,8 @@
     "url": "https://github.com/user49324809/litcourse/issues"
   },
   "homepage": "https://github.com/user49324809/litcourse#readme",
-  "description": ""
+  "description": "",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
 }
