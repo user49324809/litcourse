@@ -1,0 +1,17 @@
+services:
+  web:
+    build: .
+    container_name: literature
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+
+  db:
+    image: mysql:5.7
+    container_name: course_platform
+    environment:
+      - MYSQL_ROOT_PASSWORD=root
+      - MYSQL_DATABASE=course_platform
+    ports:
+      - "3307:3306"

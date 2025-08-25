@@ -1,0 +1,21 @@
+{
+  "name": "literature",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/user49324809/litcourse.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/user49324809/litcourse/issues"
+  },
+  "homepage": "https://github.com/user49324809/litcourse#readme",
+  "description": ""
+}

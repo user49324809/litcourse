@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS course_platform;
+USE course_platform;
+
+DROP TABLE IF EXISTS reviews;
+
+CREATE TABLE IF NOT EXISTS reviews (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    message VARCHAR(500) NOT NULL,
+    theme VARCHAR(255) NOT NULL,
+    rating INT DEFAULT 5,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,40 @@
+.site-footer {
+    background-color: #264653;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 10px 0 0 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.footer-nav ul li a {
+    color: #f4a261;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-nav ul li a:hover {
+    color: #e9c46a;
+}
+
+@media screen and (max-width: 480px) {
+    .footer-nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px; 
+        margin: 10px 0 0 0;
+    }
+}

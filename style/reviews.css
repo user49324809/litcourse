@@ -1,0 +1,124 @@
+.reviews-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.review-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    background: #f9f9f9;
+}
+
+.review-card h3 {
+    margin: 0 0 5px;
+}
+
+.review-card .theme {
+    font-weight: bold;
+    color: #555;
+}
+
+.review-card .rating {
+    color: orange;
+}
+
+.review-card .date {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.reviews-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+form {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form input[type="text"],
+form textarea,
+form input[type="date"] {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+form button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #007BFF;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+.review-card {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.review-card h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+}
+
+.review-card .theme {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.review-card p {
+    margin: 5px 0;
+}
+
+.review-card p:nth-last-child(1) {
+    font-size: 0.8rem;
+    color: #888;
+}
